@@ -1,0 +1,29 @@
+# Unity Project - Track only 3 folders: Assets, Packages, ProjectSettings
+
+# Ignore all files and folders by default
+/*
+
+# Keep only these 3 folders
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+
+# Allow git and doc files
+!.gitignore
+!README.md
+
+# Nested files pattern - allow contents of tracked folders
+!/Assets/**
+!/Packages/**
+!/ProjectSettings/**
+
+# Asset meta files should be tracked
+!**/*.meta
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
